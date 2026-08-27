@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build output
+frontend/dist/
+frontend/build/
+
+# Database
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+# Storage
+backend/storage/streams/
+backend/storage/recordings/
+backend/storage/uploads/
+backend/storage/database/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Misc
+*.tgz
+*.tar.gz
+coverage/
+.nyc_output/
